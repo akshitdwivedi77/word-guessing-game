@@ -1,2 +1,3 @@
 # word-guessing-game
-my second sem mini project
+my second semester mini project 
+guided by Aagman sir
